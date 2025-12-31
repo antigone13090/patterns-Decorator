@@ -45,3 +45,6 @@ gradle run
 
 ## Lire la doc
 - `docs/DECORATOR.md`
+
+## Documentation FR
+- docs/EXPLICATION_FR.md
